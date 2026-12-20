@@ -1,0 +1,26 @@
+
+PYTHON PROGRAMMING
+
+Topic: Automatic File Organizer
+
+Python is a high-level programming language.
+
+Python is used for:
+1. Web development
+2. Data analysis
+3. Automation
+4. Artificial Intelligence
+
+File Organization:
+A file organizer is a program that arranges files
+into different folders based on their file extensions.
+
+Examples:
+.jpg - Images
+.pdf - Documents
+.txt - Text files
+.mp3 - Audio files
+.mp4 - Videos
+
+Conclusion:
+Python makes file organization easier and faster.
